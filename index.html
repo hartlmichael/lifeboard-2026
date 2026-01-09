@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>LifeBoard 2026 – Konzept C</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="grid-container">
+
+    <!-- Leuchtturmziel -->
+    <section class="goal-main">
+      <label for="mainGoal">🎯 Leuchtturmziel (Monatsziel):</label>
+      <textarea id="mainGoal" placeholder="Zentrales Monatsziel eingeben..."></textarea>
+    </section>
+
+    <!-- Lebensbereich: Gesundheit -->
+    <section class="life-areas">
+      <div class="life-card" data-area="gesundheit">
+        <h2>Gesundheit</h2>
+
+        <!-- Monatsziel-Anzeige -->
+        <p class="monatsziel-hinweis">
+          🎯 Monatsziel: <span class="monatsziel-display">–</span>
+        </p>
+
+        <!-- Inselziel -->
+        <textarea placeholder="🏝️ Inselziel" class="inselziel"></textarea>
+
+        <!-- Ruderschläge -->
+        <div class="ruderschlaege">
+          <textarea placeholder="1. Ruderschlag"></textarea>
+          <textarea placeholder="2. Ruderschlag"></textarea>
+          <textarea placeholder="3. Ruderschlag"></textarea>
+        </div>
+
+        <!-- KPI / Fokus -->
+        <textarea placeholder="📝 Fokus / KPI" class="kpi"></textarea>
+
+        <!-- Matrix Sync -->
+        <div class="matrix-sync">
+          <button>⬅ Aus Matrix</button>
+          <button>➡ In Matrix</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

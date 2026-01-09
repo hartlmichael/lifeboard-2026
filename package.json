@@ -1,0 +1,14 @@
+{
+  "name": "lifeboard-2026-konzept-c",
+  "version": "1.0.0",
+  "description": "LifeBoard 2026 – Konzept C als Electron App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "LifeBoard Dev",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.1.0"
+  }
+}
